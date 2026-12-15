@@ -1,0 +1,145 @@
+
+> fitcar@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m354[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m11:56:29 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:56:29 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtailwind.config.js[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/CaloriesDonut.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DailyDashboard.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DateSelector.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/database/ProductDetail.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/BottomNav.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/BarcodeScanner.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MacroBar.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/review/ReviewConfirmation.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/settings/SettingsScreen.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/ui/Badge.tsx[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Database.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/DictationInput.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/PhotoInput.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/RegisterModal.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Button.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Card.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Input.tsx, /src/index.css[22m
+[2m11:56:46 a. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/ui/Modal.tsx[22m
+[2m11:56:53 a. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:13:54 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m1:35:15 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m3:41:13 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mfitia-mockup.html[22m
+[2m3:56:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DateSelector.tsx, /src/index.css[22m
+[2m4:02:33 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/PhotoInput.tsx, /src/index.css[22m
+[2m4:05:17 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/BarcodeScanner.tsx, /src/index.css[22m
+[2m4:08:30 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m4:10:04 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/review/ReviewConfirmation.tsx, /src/index.css[22m
+[2m4:16:01 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/register/BarcodeScanner.tsx, /src/components/register/DictationInput.tsx, /src/components/register/PhotoInput.tsx[22m
+[2m4:16:49 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/register/BarcodeScanner.tsx, /src/components/register/DictationInput.tsx, /src/components/register/PhotoInput.tsx[22m
+[2m4:17:38 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/BottomNav.tsx, /src/index.css[22m
+[2m4:18:07 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/FloatingAddButton.tsx, /src/index.css[22m
+[2m4:19:12 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DailyDashboard.tsx, /src/index.css[22m
+[2m4:19:49 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DateSelector.tsx, /src/index.css[22m
+[2m4:21:43 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m4:23:02 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/database/ProductDetail.tsx, /src/index.css[22m
+[2m4:24:44 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/BarcodeScanner.tsx, /src/index.css[22m
+[2m4:25:53 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/DictationInput.tsx, /src/index.css[22m
+[2m4:28:12 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m4:28:57 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/PhotoInput.tsx, /src/index.css[22m
+[2m4:29:45 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/RegisterModal.tsx, /src/index.css[22m
+[2m4:32:05 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/review/ReviewConfirmation.tsx, /src/index.css[22m
+[2m4:34:16 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/settings/SettingsScreen.tsx, /src/index.css[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/CaloriesDonut.tsx, /src/index.css[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MacroBar.tsx, /src/index.css[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Button.tsx, /src/index.css[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Card.tsx, /src/index.css[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Input.tsx, /src/index.css[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/ui/Modal.tsx[22m
+[2m5:12:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/layout/BottomNav.tsx, /src/components/review/ReviewConfirmation.tsx, /src/components/ui/Card.tsx, /src/components/ui/Button.tsx, /src/components/ui/Input.tsx[22m
+[2m12:04:39 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:04:39 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Database.tsx, /src/index.css[22m
+[2m12:30:51 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+[2m12:30:52 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Settings.tsx, /src/index.css[22m
+[2m12:43:24 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:43:43 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DailyDashboard.tsx, /src/index.css[22m
+[2m12:44:10 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:44:33 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/database/ProductDetail.tsx, /src/index.css[22m
+[2m12:44:42 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/BottomNav.tsx, /src/index.css[22m
+[2m12:44:48 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m12:44:56 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/BottomNav.tsx, /src/index.css[22m
+[2m12:45:17 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/BarcodeScanner.tsx, /src/index.css[22m
+[2m12:45:32 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/DictationInput.tsx, /src/index.css[22m
+[2m12:45:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:46:06 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/PhotoInput.tsx, /src/index.css[22m
+[2m12:46:19 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/RegisterModal.tsx, /src/index.css[22m
+[2m12:46:45 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/review/ReviewConfirmation.tsx, /src/index.css[22m
+[2m12:47:17 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/settings/SettingsScreen.tsx, /src/index.css[22m
+[2m12:47:37 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:48:24 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:48:45 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/database/ProductDetail.tsx, /src/index.css[22m
+[2m12:49:10 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:49:25 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/PhotoInput.tsx, /src/index.css[22m
+[2m12:49:56 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/review/ReviewConfirmation.tsx, /src/index.css[22m
+[2m12:50:26 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/settings/SettingsScreen.tsx, /src/index.css[22m
+[2m12:50:44 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:51:17 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:51:44 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:52:00 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:52:34 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:52:56 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:53:12 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/FloatingAddButton.tsx, /src/index.css[22m
+[2m12:53:36 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:53:53 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:54:19 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:54:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:55:19 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:55:42 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m12:56:11 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m12:56:38 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:57:15 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:57:54 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:58:25 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:58:52 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m12:59:52 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m1:00:31 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m1:39:04 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m1:39:53 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m1:40:08 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m1:40:44 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Database.tsx, /src/index.css[22m
+[2m1:40:50 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m1:41:18 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/FloatingAddButton.tsx, /src/index.css[22m
+[2m1:41:37 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m1:41:48 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Button.tsx, /src/index.css[22m
+[2m1:42:15 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Button.tsx, /src/index.css[22m
+[2m1:42:24 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtailwind.config.js[22m
+[2m1:42:37 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtailwind.config.js[22m
+[2m1:42:47 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Button.tsx, /src/index.css[22m
+[2m1:42:57 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Button.tsx, /src/index.css[22m
+[2m3:41:43 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mfitia-mockup.html[22m
+[2m3:42:17 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtailwind.config.js[22m
+[2m3:42:24 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m3:43:02 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m3:44:10 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m3:47:21 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/BottomNav.tsx, /src/index.css[22m
+[2m3:47:42 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/FloatingAddButton.tsx, /src/index.css[22m
+[2m3:48:37 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DailyDashboard.tsx, /src/index.css[22m
+[2m3:49:53 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m3:50:04 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DateSelector.tsx, /src/index.css[22m
+[2m3:51:05 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/PhotoInput.tsx, /src/index.css[22m
+[2m3:53:46 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/register/MealsDatabase.tsx, /src/index.css[22m
+[2m3:57:38 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Card.tsx, /src/index.css[22m
+[2m3:58:07 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/Input.tsx, /src/index.css[22m
+[2m3:58:35 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/ui/Modal.tsx[22m
+[2m3:58:48 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/layout/BottomNav.tsx, /src/components/review/ReviewConfirmation.tsx, /src/components/ui/Card.tsx, /src/components/ui/Button.tsx, /src/components/ui/Input.tsx[22m
+[2m4:01:03 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /src/components/review/ReviewConfirmation.tsx, /src/components/dashboard/DailyDashboard.tsx, /src/components/dashboard/MealSection.tsx[22m
+[2m4:01:32 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m4:01:41 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m4:01:57 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m4:02:10 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/DailyDashboard.tsx, /src/index.css[22m
+[2m4:02:23 p. m.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/dashboard/MealSection.tsx, /src/index.css[22m
+[2m4:06:09 p. m.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
